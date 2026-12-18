@@ -1,0 +1,12 @@
+{
+  "title": "SerialCare | Chamber queue",
+  "description": "Book a doctor serial and follow the chamber queue.",
+  "language": "en",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
