@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1580" height="1420" viewBox="0 0 1580 1420" font-family="Inter,Arial,sans-serif" fill="#17273b">
+<rect x="0" y="0" width="1580" height="1420" rx="0" fill="#f5f8fa"/>
+<text x="60" y="72" font-size="40" fill="#007f74" font-weight="700">SerialCare   /   Chamber queue</text>
+<text x="60" y="115" font-size="21" fill="#607084" font-weight="550">Patient &amp; caregiver   •   Book remotely, confirm attendance and follow the serial instead of waiting at the chamber.</text>
+<rect x="60" y="167" width="320" height="465" rx="14" fill="white"/>
+<text x="82" y="210" font-size="15" fill="#007f74" font-weight="550">01   /   Patient</text>
+<text x="82" y="256" font-size="24" fill="#17273b" font-weight="550">Find a doctor</text>
+<text x="393" y="390" font-size="32" fill="#007f74" font-weight="550">→</text>
+<text x="82" y="310" font-size="20" fill="#17273b" font-weight="550">Dr. Mahmud Hasan</text>
+<text x="82" y="342" font-size="16" fill="#607084" font-weight="550">Cardiologist   •   Room 201</text>
+<text x="82" y="375" font-size="16" fill="#607084" font-weight="550">4:00 – 8:00 PM</text>
+<rect x="82" y="409" width="274" height="50" rx="10" fill="#007f74"/>
+<text x="100" y="441" font-size="17" fill="white" font-weight="600">Book serial   →</text>
+<text x="82" y="512" font-size="20" fill="#17273b" font-weight="550">Dr. Anis Rahman</text>
+<text x="82" y="552" font-size="17" fill="#9b5a03" font-weight="550">No serials left</text>
+<text x="82" y="588" font-size="16" fill="#607084" font-weight="550">Choose another doctor.</text>
+<rect x="440" y="167" width="320" height="465" rx="14" fill="white"/>
+<text x="462" y="210" font-size="15" fill="#007f74" font-weight="550">02   /   Patient</text>
+<text x="462" y="256" font-size="24" fill="#17273b" font-weight="550">Patient details</text>
+<text x="773" y="390" font-size="32" fill="#007f74" font-weight="550">→</text>
+<text x="462" y="310" font-size="17" fill="#007f74" font-weight="550">Myself     /     Someone else</text>
+<text x="462" y="356" font-size="17" fill="#17273b" font-weight="550">Patient name</text>
+<rect x="462" y="371" width="274" height="48" rx="14" fill="#f5f8fa"/>
+<text x="474" y="402" font-size="16" fill="#607084" font-weight="550">Rahim Ali</text>
+<text x="462" y="455" font-size="17" fill="#17273b" font-weight="550">Mobile number</text>
+<rect x="462" y="468" width="274" height="48" rx="14" fill="#f5f8fa"/>
+<text x="474" y="498" font-size="16" fill="#607084" font-weight="550">01700000000</text>
+<rect x="462" y="551" width="274" height="50" rx="10" fill="#007f74"/>
+<text x="480" y="583" font-size="17" fill="white" font-weight="600">Confirm booking   →</text>
+<rect x="820" y="167" width="320" height="465" rx="14" fill="white"/>
+<text x="842" y="210" font-size="15" fill="#007f74" font-weight="550">03   /   Patient</text>
+<text x="842" y="256" font-size="24" fill="#17273b" font-weight="550">Serial booked</text>
+<text x="1153" y="390" font-size="32" fill="#007f74" font-weight="550">→</text>
+<text x="842" y="310" font-size="20" fill="#17273b" font-weight="550">Rahim Ali   •   Serial 21</text>
+<rect x="842" y="335" width="274" height="70" rx="14" fill="#def7ed"/>
+<text x="857" y="377" font-size="22" fill="#007f74" font-weight="550">Now serving     08</text>
+<text x="842" y="445" font-size="17" fill="#9b5a03" font-weight="550">Doctor 15 minutes late</text>
+<text x="842" y="480" font-size="16" fill="#607084" font-weight="550">Check in when 3 are ahead.</text>
+<rect x="842" y="510" width="274" height="50" rx="10" fill="#007f74"/>
+<text x="860" y="542" font-size="17" fill="white" font-weight="600">I’m coming</text>
+<text x="842" y="600" font-size="17" fill="#b03b36" font-weight="550">Cancel booking   →</text>
+<rect x="1200" y="167" width="320" height="465" rx="14" fill="white"/>
+<text x="1222" y="210" font-size="15" fill="#007f74" font-weight="550">04   /   Patient</text>
+<text x="1222" y="256" font-size="24" fill="#17273b" font-weight="550">Booking cancelled</text>
+<text x="1222" y="310" font-size="16" fill="#607084" font-weight="550">Your place has been released.</text>
+<rect x="1222" y="365" width="274" height="50" rx="10" fill="#007f74"/>
+<text x="1240" y="397" font-size="17" fill="white" font-weight="600">Back to all doctors</text>
+<text x="1222" y="493" font-size="17" fill="#007f74" font-weight="550">Queue update</text>
+<text x="1222" y="533" font-size="16" fill="#607084" font-weight="550">One serial is available again.</text>
+<text x="60" y="716" font-size="21" fill="#607084" font-weight="550">Chamber assistant   •   Add walk-ins  →  Check in arrivals  →  Call next  →  Complete or skip  →  Return late patients</text>
+<rect x="60" y="760" width="940" height="415" rx="14" fill="white"/>
+<text x="90" y="814" font-size="26" fill="#17273b" font-weight="550">Today’s queue</text>
+<rect x="592" y="782" width="155" height="50" rx="10" fill="#007f74"/>
+<text x="610" y="814" font-size="17" fill="white" font-weight="600">Set delay</text>
+<rect x="762" y="782" width="207" height="50" rx="10" fill="#007f74"/>
+<text x="780" y="814" font-size="17" fill="white" font-weight="600">+ Add patient</text>
+<rect x="90" y="858" width="420" height="140" rx="14" fill="#007f74"/>
+<text x="112" y="895" font-size="17" fill="white" font-weight="550">Now serving</text>
+<text x="112" y="957" font-size="32" fill="white" font-weight="550">08   Abdul Karim</text>
+<text x="545" y="892" font-size="22" fill="#17273b" font-weight="550">Dr. Mahmud Hasan</text>
+<text x="545" y="921" font-size="16" fill="#607084" font-weight="550">12 in queue   /   6 completed   /   1 skipped</text>
+<rect x="545" y="947" width="274" height="50" rx="10" fill="#007f74"/>
+<text x="563" y="979" font-size="17" fill="white" font-weight="600">Call next patient   →</text>
+<rect x="836" y="947" width="130" height="50" rx="10" fill="#007f74"/>
+<text x="854" y="979" font-size="17" fill="white" font-weight="600">Skip</text>
+<text x="93" y="1062" font-size="19" fill="#17273b" font-weight="550">09     Fatema Begum</text>
+<text x="406" y="1062" font-size="16" fill="#607084" font-weight="550">Online</text>
+<text x="547" y="1062" font-size="17" fill="#007f74" font-weight="550">Checked in</text>
+<text x="840" y="1062" font-size="17" fill="#007f74" font-weight="550">Undo</text>
+<text x="93" y="1131" font-size="19" fill="#17273b" font-weight="550">21     Rahim Ali</text>
+<text x="406" y="1131" font-size="16" fill="#607084" font-weight="550">Online</text>
+<text x="547" y="1131" font-size="17" fill="#007f74" font-weight="550">Confirmed</text>
+<text x="840" y="1131" font-size="17" fill="#007f74" font-weight="550">Check in</text>
+<rect x="1040" y="760" width="480" height="415" rx="14" fill="white"/>
+<text x="1070" y="814" font-size="24" fill="#17273b" font-weight="550">Session controls</text>
+<text x="1070" y="875" font-size="17" fill="#17273b" font-weight="550">Set delay → Update patient ticket</text>
+<text x="1070" y="925" font-size="17" fill="#17273b" font-weight="550">Check in → Mark patient present</text>
+<text x="1070" y="975" font-size="17" fill="#17273b" font-weight="550">Call next → Complete current visit</text>
+<text x="1070" y="1025" font-size="17" fill="#17273b" font-weight="550">Skip → Move to skipped list</text>
+<text x="1070" y="1075" font-size="17" fill="#17273b" font-weight="550">Return → Restore original serial</text>
+<text x="1070" y="1125" font-size="17" fill="#17273b" font-weight="550">Cancel → Release capacity</text>
+<text x="60" y="1244" font-size="22" fill="#17273b" font-weight="550">Design system   /   Inter   •   30 title   /   18 heading   /   17 patient text   /   14 table text</text>
+<rect x="60" y="1290" width="200" height="50" rx="10" fill="#007f74"/>
+<text x="78" y="1322" font-size="17" fill="white" font-weight="600">Primary action</text>
+<rect x="320" y="1290" width="194" height="50" rx="25" fill="#def7ed"/>
+<text x="340" y="1322" font-size="17" fill="#087753" font-weight="550">•  Checked in</text>
+<rect x="560" y="1290" width="194" height="50" rx="25" fill="#ffefd4"/>
+<text x="580" y="1322" font-size="17" fill="#9b5a03" font-weight="550">•  Waiting</text>
+<rect x="800" y="1290" width="194" height="50" rx="25" fill="#e2eeff"/>
+<text x="820" y="1322" font-size="17" fill="#205bad" font-weight="550">•  Confirmed</text>
+<rect x="1040" y="1290" width="194" height="50" rx="25" fill="#ffe7e4"/>
+<text x="1060" y="1322" font-size="17" fill="#b03b36" font-weight="550">•  Cancelled</text>
+<rect x="1280" y="1290" width="194" height="50" rx="25" fill="#ffe7e4"/>
+<text x="1300" y="1322" font-size="17" fill="#b03b36" font-weight="550">•  Skipped</text>
+</svg>
